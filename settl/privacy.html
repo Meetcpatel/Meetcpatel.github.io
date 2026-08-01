@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Settl</title>
+<meta name="description" content="Privacy policy for Settl, an expense splitting app for Android.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1d21;
+    --muted: #5c6670;
+    --line: #e3e8ec;
+    --accent: #0f8b8d;
+    --card: #f6f9fa;
+    --code: #eef3f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111417;
+      --fg: #e6eaed;
+      --muted: #98a3ad;
+      --line: #262c31;
+      --accent: #35b6b8;
+      --card: #171b1f;
+      --code: #1c2226;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; }
+  header { padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.02em; }
+  .sub { color: var(--muted); font-size: .95rem; margin: 0; }
+  h2 {
+    font-size: 1.2rem; margin: 2.75rem 0 .85rem; letter-spacing: -.01em;
+    padding-top: .25rem;
+  }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .5rem; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  code {
+    background: var(--code); padding: .15em .4em; border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .875em;
+  }
+  .callout {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.1rem 1.25rem;
+    margin: 2rem 0;
+  }
+  .callout p { margin: 0; }
+  .callout strong { color: var(--fg); }
+  .tablewrap { overflow-x: auto; margin: 1.25rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 34rem; }
+  th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy for Settl</h1>
+  <p class="sub">Last updated 2 August 2026 &middot; Applies to the Settl Android app (<code>com.settl.app</code>)</p>
+</header>
+
+<div class="callout">
+  <p><strong>The short version.</strong> Settl has no accounts and no server of its own.
+  Every group, member name, expense, and amount you enter stays on your phone and is
+  never sent to us. What we do receive is limited to anonymous usage counts and crash
+  diagnostics, used to keep the app working.</p>
+</div>
+
+<h2>1. Who is responsible</h2>
+<p>
+  Settl is published by Meet Patel, an independent developer. For any question about
+  this policy or your data, write to
+  <a href="mailto:meetcpatel906@gmail.com">meetcpatel906@gmail.com</a>.
+</p>
+
+<h2>2. Information that stays on your device</h2>
+<p>
+  Everything you create in Settl is written to your phone's local storage and nowhere
+  else. This includes:
+</p>
+<ul>
+  <li>Group names, and the member names you type in</li>
+  <li>Expense titles, amounts, dates, who paid, and how each expense is split</li>
+  <li>Your chosen default currency and the group you last opened</li>
+</ul>
+<p>
+  This information is never transmitted to us, to any server we run, or to any third
+  party. It is not backed up to an account, because Settl has no accounts. It stays
+  readable only by the app on your device.
+</p>
+<p>
+  Depending on your Android settings, this data may be included in your device's own
+  backups to Google. That backup is governed by
+  <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>,
+  not this one.
+</p>
+
+<h2>3. Information we receive</h2>
+
+<h3>3.1 Anonymous usage analytics</h3>
+<p>
+  Settl uses <a href="https://posthog.com/" rel="noopener">PostHog</a>, hosted on its
+  European infrastructure, to understand which features people use. Events carry counts
+  only — never names, expense titles, or amounts. The complete list of what the app
+  sends is:
+</p>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Event</th><th>Information attached</th></tr></thead>
+  <tbody>
+    <tr><td><code>app_opened</code></td><td>None</td></tr>
+    <tr><td><code>group_created</code></td><td>Number of members</td></tr>
+    <tr><td><code>group_opened</code></td><td>Number of members, number of expenses</td></tr>
+    <tr><td><code>expense_added</code></td><td>How many people it was split between, total members, whether it was split across everyone</td></tr>
+    <tr><td><code>expense_deleted</code></td><td>Whether it was deleted from the activity view</td></tr>
+    <tr><td><code>currency_changed</code></td><td>The currency code, e.g. <code>USD</code></td></tr>
+    <tr><td><code>settings_item_tapped</code></td><td>Which settings row was tapped</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  Alongside these events, PostHog records a randomly generated identifier stored on your
+  device, your device model, operating system version, app version, language, and time
+  zone. Your IP address is used by PostHog to derive an approximate region and is not
+  used by us to identify you. The random identifier is not linked to your name, email,
+  or any account, because Settl never asks for those.
+</p>
+
+<h3>3.2 Crash and performance diagnostics</h3>
+<p>
+  Settl uses <a href="https://sentry.io/" rel="noopener">Sentry</a> to find out when the
+  app breaks. When an error occurs, Sentry receives a technical report: the error and its
+  stack trace, your device model, operating system version, and app version, plus a trail
+  of recent in-app actions such as which screen you were on.
+</p>
+<p>
+  The Sentry integration is deliberately configured <em>not</em> to attach your IP address
+  or any user identifier to these reports.
+</p>
+<p>
+  Sentry also records a <strong>masked visual reconstruction</strong> of the app around the
+  time of an error, and for a small random sample of sessions. All text, images, and
+  graphics are masked out before anything leaves your device, so the recording shows layout
+  and interaction — not your group members, expenses, or amounts.
+</p>
+
+<h3>3.3 Problem reports you choose to send</h3>
+<p>
+  If you tap <em>Report a Problem</em> in Settings and submit the form, the message you
+  write is sent to Sentry, together with your name and email address if you choose to fill
+  those fields in. All three fields are optional and nothing is sent unless you submit the
+  form yourself.
+</p>
+
+<h3>3.4 App updates</h3>
+<p>
+  Settl checks for over-the-air updates through
+  <a href="https://expo.dev/" rel="noopener">Expo Application Services</a>. That check
+  tells Expo which app and runtime version you are running, and necessarily reveals your
+  IP address as any network request does. No information about your expenses is involved.
+</p>
+
+<h3>3.5 Google Play</h3>
+<p>
+  Settl is distributed through Google Play, and may show Play's built-in "rate this app"
+  prompt. Google independently collects installation and crash statistics as the store
+  operator, under
+  <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.
+</p>
+
+<h2>4. What Settl never does</h2>
+<ul>
+  <li>No account, sign-up, login, or password</li>
+  <li>No collection of your name, email address, or phone number, other than in a problem report you choose to submit</li>
+  <li>No access to your contacts, photos, camera, microphone, or precise location</li>
+  <li>No advertising, no ad networks, and no sale or sharing of data with data brokers</li>
+  <li>No transmission of your groups, expenses, or amounts off your device</li>
+</ul>
+
+<h2>5. Why we process this information</h2>
+<p>
+  Usage analytics and crash diagnostics are processed on the basis of our legitimate
+  interest in keeping Settl working and deciding what to improve, and are limited to what
+  is needed for that purpose. A problem report is processed on the basis of your consent,
+  given by submitting it.
+</p>
+
+<h2>6. Who processes data on our behalf</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Provider</th><th>Purpose</th><th>Policy</th></tr></thead>
+  <tbody>
+    <tr><td>PostHog (EU)</td><td>Anonymous usage analytics</td><td><a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a></td></tr>
+    <tr><td>Sentry</td><td>Crash and performance diagnostics</td><td><a href="https://sentry.io/privacy/" rel="noopener">sentry.io/privacy</a></td></tr>
+    <tr><td>Expo</td><td>App update delivery</td><td><a href="https://expo.dev/privacy" rel="noopener">expo.dev/privacy</a></td></tr>
+    <tr><td>Google Play</td><td>Distribution</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  These providers may process data outside your country. Where that involves transfers out
+  of the European Economic Area, they rely on the safeguards described in their own
+  policies linked above.
+</p>
+
+<h2>7. How long information is kept</h2>
+<p>
+  Data on your device is kept until you delete it in the app, clear the app's storage, or
+  uninstall Settl. Analytics events and crash reports are retained by our providers under
+  their standard retention periods, after which they are deleted automatically.
+</p>
+
+<h2>8. Your choices and rights</h2>
+<p>
+  Because Settl holds your expense data locally and identifies you to no one, the most
+  direct control is in your hands: deleting a group removes it, and uninstalling the app
+  or clearing its storage removes everything at once. Note that uninstalling deletes your
+  data permanently, since there is no cloud copy to restore from.
+</p>
+<p>
+  Depending on where you live, you may have rights to access, correct, delete, or object
+  to the processing of information relating to you, and to lodge a complaint with your data
+  protection authority. Because analytics and crash data are tied only to a random
+  identifier and not to any account, we may need your help to locate the relevant records.
+  Write to <a href="mailto:meetcpatel906@gmail.com">meetcpatel906@gmail.com</a> and we will
+  respond within 30 days.
+</p>
+
+<h2>9. Children</h2>
+<p>
+  Settl is a general-purpose tool for splitting shared costs. It is not directed to
+  children under 13, and we do not knowingly collect information from them. If you believe
+  a child has provided information through a problem report, contact us and we will delete
+  it.
+</p>
+
+<h2>10. Security</h2>
+<p>
+  Your expense data never travels over the network, which removes the largest category of
+  risk. Data sent to our providers is encrypted in transit using HTTPS. No system is
+  perfectly secure, but Settl deliberately holds as little as possible.
+</p>
+
+<h2>11. Changes to this policy</h2>
+<p>
+  If this policy changes, the revised version will be published at this address with an
+  updated date at the top. Material changes affecting how information is handled will also
+  be noted in the app's release notes on Google Play.
+</p>
+
+<h2>12. Contact</h2>
+<p>
+  Meet Patel &middot;
+  <a href="mailto:meetcpatel906@gmail.com">meetcpatel906@gmail.com</a>
+</p>
+
+<footer>
+  Privacy policy for Settl (<code>com.settl.app</code>) &middot; Last updated 2 August 2026
+</footer>
+
+</div>
+</body>
+</html>
