@@ -78,7 +78,7 @@
 
 <header>
   <h1>Privacy Policy for Settl</h1>
-  <p class="sub">Last updated 2 August 2026 &middot; Applies to the Settl Android app (<code>com.settl.app</code>)</p>
+  <p class="sub">Last updated 6 December 2026 &middot; Applies to the Settl Android app (<code>com.settl.app</code>)</p>
 </header>
 
 <div class="callout">
@@ -103,6 +103,7 @@
 <ul>
   <li>Group names, and the member names you type in</li>
   <li>Expense titles, amounts, dates, who paid, and how each expense is split</li>
+  <li>Payments you record, and payment details you save for people, such as a UPI ID or a phone number</li>
   <li>Your chosen default currency and the group you last opened</li>
 </ul>
 <p>
@@ -122,30 +123,34 @@
 <h3>3.1 Anonymous usage analytics</h3>
 <p>
   Settl uses <a href="https://posthog.com/" rel="noopener">PostHog</a>, hosted on its
-  European infrastructure, to understand which features people use. Events carry counts
-  only — never names, expense titles, or amounts. The complete list of what the app
-  sends is:
+  European infrastructure, to understand which features people use and where they get
+  stuck. The app sends an event when you do something, such as open a group, add or edit
+  an expense, record a payment, open the settle-up screen or tap a row in Settings.
 </p>
-<div class="tablewrap">
-<table>
-  <thead><tr><th>Event</th><th>Information attached</th></tr></thead>
-  <tbody>
-    <tr><td><code>app_opened</code></td><td>None</td></tr>
-    <tr><td><code>group_created</code></td><td>Number of members</td></tr>
-    <tr><td><code>group_opened</code></td><td>Number of members, number of expenses</td></tr>
-    <tr><td><code>expense_added</code></td><td>How many people it was split between, total members, whether it was split across everyone</td></tr>
-    <tr><td><code>expense_deleted</code></td><td>Whether it was deleted from the activity view</td></tr>
-    <tr><td><code>currency_changed</code></td><td>The currency code, e.g. <code>USD</code></td></tr>
-    <tr><td><code>settings_item_tapped</code></td><td>Which settings row was tapped</td></tr>
-  </tbody>
-</table>
-</div>
+<p>
+  Events carry only numbers, yes/no values and fixed codes. For example:
+</p>
+<ul>
+  <li>How many members and expenses a group has, and how many people an expense was split between</li>
+  <li>Whether something happened, such as whether a payment settled the whole group or whether a payment detail was saved</li>
+  <li>Fixed codes, such as a currency code (<code>USD</code>), the type of split, or which Settings row was tapped</li>
+  <li>How many days you have used the app</li>
+  <li>A group key: a one-way scrambled code that tells groups apart without revealing anything about them</li>
+</ul>
+<p>
+  Events never contain group names, member names, expense titles, notes, amounts or
+  payment details.
+</p>
 <p>
   Alongside these events, PostHog records a randomly generated identifier stored on your
   device, your device model, operating system version, app version, language, and time
-  zone. Your IP address is used by PostHog to derive an approximate region and is not
-  used by us to identify you. The random identifier is not linked to your name, email,
-  or any account, because Settl never asks for those.
+  zone. PostHog uses your IP address to work out an approximate location (country and
+  city); we do not use it to identify you. The random identifier is not linked to your
+  name, email, or any account, because Settl never asks for those.
+</p>
+<p>
+  When the app hits an error, a technical report (the error and where in the code it
+  happened) is also sent to PostHog, so we can count how often it happens.
 </p>
 
 <h3>3.2 Crash and performance diagnostics</h3>
@@ -153,28 +158,35 @@
   Settl uses <a href="https://sentry.io/" rel="noopener">Sentry</a> to find out when the
   app breaks. When an error occurs, Sentry receives a technical report: the error and its
   stack trace, your device model, operating system version, and app version, plus a trail
-  of recent in-app actions such as which screen you were on.
+  of recent in-app actions such as which screen you were on. Sentry also receives timing
+  data, such as how long a screen took to load.
 </p>
 <p>
   The Sentry integration is deliberately configured <em>not</em> to attach your IP address
-  or any user identifier to these reports.
-</p>
-<p>
-  Sentry also records a <strong>masked visual reconstruction</strong> of the app around the
-  time of an error, and for a small random sample of sessions. All text, images, and
-  graphics are masked out before anything leaves your device, so the recording shows layout
-  and interaction — not your group members, expenses, or amounts.
+  or any user identifier to these reports. Neither Sentry nor PostHog records your screen:
+  session replay is turned off in both.
 </p>
 
-<h3>3.3 Problem reports you choose to send</h3>
+<h3>3.3 Short in-app surveys</h3>
 <p>
-  If you tap <em>Report a Problem</em> in Settings and submit the form, the message you
-  write is sent to Sentry, together with your name and email address if you choose to fill
-  those fields in. All three fields are optional and nothing is sent unless you submit the
-  form yourself.
+  Settl may occasionally show a one-question survey, such as what you use Settl for. If you
+  answer, your answer is sent to PostHog with the random identifier described above. You
+  can close a survey without answering, and surveys never ask for your name or email.
 </p>
 
-<h3>3.4 App updates</h3>
+<h3>3.4 Problem reports and feedback you choose to send</h3>
+<p>
+  If you tap <em>Report a Problem</em> and submit the form, the message you write is sent
+  to Sentry. Nothing is sent unless you submit the form yourself. In Settl 1.6.0 and
+  earlier, the form also has optional name and email fields; if you fill them in, they are
+  sent with your report. Later versions don't ask for them.
+</p>
+<p>
+  If you tap <em>Send Feedback</em>, your email app opens a message to us. If you send it,
+  we receive your email address and whatever you write, as with any email.
+</p>
+
+<h3>3.5 App updates</h3>
 <p>
   Settl checks for over-the-air updates through
   <a href="https://expo.dev/" rel="noopener">Expo Application Services</a>. That check
@@ -182,7 +194,7 @@
   IP address as any network request does. No information about your expenses is involved.
 </p>
 
-<h3>3.5 Google Play</h3>
+<h3>3.6 Google Play</h3>
 <p>
   Settl is distributed through Google Play, and may show Play's built-in "rate this app"
   prompt. Google independently collects installation and crash statistics as the store
@@ -193,7 +205,7 @@
 <h2>4. What Settl never does</h2>
 <ul>
   <li>No account, sign-up, login, or password</li>
-  <li>No collection of your name, email address, or phone number, other than in a problem report you choose to submit</li>
+  <li>No collection of your name, email address, or phone number, unless you email us</li>
   <li>No access to your contacts, photos, camera, microphone, or precise location</li>
   <li>No advertising, no ad networks, and no sale or sharing of data with data brokers</li>
   <li>No transmission of your groups, expenses, or amounts off your device</li>
@@ -203,8 +215,8 @@
 <p>
   Usage analytics and crash diagnostics are processed on the basis of our legitimate
   interest in keeping Settl working and deciding what to improve, and are limited to what
-  is needed for that purpose. A problem report is processed on the basis of your consent,
-  given by submitting it.
+  is needed for that purpose. Survey answers, problem reports and emails are processed on
+  the basis of your consent, given by sending them.
 </p>
 
 <h2>6. Who processes data on our behalf</h2>
@@ -212,8 +224,8 @@
 <table>
   <thead><tr><th>Provider</th><th>Purpose</th><th>Policy</th></tr></thead>
   <tbody>
-    <tr><td>PostHog (EU)</td><td>Anonymous usage analytics</td><td><a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a></td></tr>
-    <tr><td>Sentry</td><td>Crash and performance diagnostics</td><td><a href="https://sentry.io/privacy/" rel="noopener">sentry.io/privacy</a></td></tr>
+    <tr><td>PostHog (EU)</td><td>Anonymous usage analytics, error counts and in-app surveys</td><td><a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a></td></tr>
+    <tr><td>Sentry</td><td>Crash and performance diagnostics, problem reports</td><td><a href="https://sentry.io/privacy/" rel="noopener">sentry.io/privacy</a></td></tr>
     <tr><td>Expo</td><td>App update delivery</td><td><a href="https://expo.dev/privacy" rel="noopener">expo.dev/privacy</a></td></tr>
     <tr><td>Google Play</td><td>Distribution</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
   </tbody>
@@ -252,7 +264,7 @@
 <p>
   Settl is a general-purpose tool for splitting shared costs. It is not directed to
   children under 13, and we do not knowingly collect information from them. If you believe
-  a child has provided information through a problem report, contact us and we will delete
+  a child has sent us information in a survey answer, problem report or email, contact us and we will delete
   it.
 </p>
 
@@ -277,7 +289,7 @@
 </p>
 
 <footer>
-  Privacy policy for Settl (<code>com.settl.app</code>) &middot; Last updated 2 August 2026
+  Privacy policy for Settl (<code>com.settl.app</code>) &middot; Last updated 6 December 2026
 </footer>
 
 </div>
