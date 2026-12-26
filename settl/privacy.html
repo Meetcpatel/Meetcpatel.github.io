@@ -78,14 +78,15 @@
 
 <header>
   <h1>Privacy Policy for Settl</h1>
-  <p class="sub">Last updated 6 December 2026 &middot; Applies to the Settl Android app (<code>com.settl.app</code>)</p>
+  <p class="sub">Last updated 26 December 2026 &middot; Applies to the Settl Android app (<code>com.settl.app</code>)</p>
 </header>
 
 <div class="callout">
   <p><strong>The short version.</strong> Settl has no accounts and no server of its own.
-  Every group, member name, expense, and amount you enter stays on your phone and is
-  never sent to us. What we do receive is limited to anonymous usage counts and crash
-  diagnostics, used to keep the app working.</p>
+  Every group, member name, expense, and amount you enter is kept on your phone and is
+  never sent to us. What we do receive is limited to usage data, error reports and speed
+  reports, used to keep the app working. From version 1.7 you can turn usage data off in
+  Settings.</p>
 </div>
 
 <h2>1. Who is responsible</h2>
@@ -97,8 +98,8 @@
 
 <h2>2. Information that stays on your device</h2>
 <p>
-  Everything you create in Settl is written to your phone's local storage and nowhere
-  else. This includes:
+  Everything you create in Settl is written to your phone's local storage. It leaves your
+  phone only if you share it or back it up, as described below. This includes:
 </p>
 <ul>
   <li>Group names, and the member names you type in</li>
@@ -107,9 +108,23 @@
   <li>Your chosen default currency and the group you last opened</li>
 </ul>
 <p>
-  This information is never transmitted to us, to any server we run, or to any third
-  party. It is not backed up to an account, because Settl has no accounts. It stays
-  readable only by the app on your device.
+  Settl never sends this information to us or to any server we run. It is not backed up
+  to an account, because Settl has no accounts.
+</p>
+<p>
+  <strong>When you share.</strong> If you share a summary, a page, a CSV file or a backup,
+  it goes to the app or person you choose.
+</p>
+<p>
+  <strong>Automatic backup (from version 1.7).</strong> This is off until you turn it on in
+  Settings and pick a folder. Settl then saves a backup file there when you leave the app,
+  at most one for each day, and keeps the last 7. If that folder syncs to a cloud service,
+  the files are copied there too, under that service's own policy. We never receive them.
+  Turning automatic backup off stops new files.
+</p>
+<p>
+  Backup files are not encrypted. They hold everything in Settl, including names and saved
+  payment details, so anyone who can open the file can read them.
 </p>
 <p>
   Depending on your Android settings, this data may be included in your device's own
@@ -120,7 +135,7 @@
 
 <h2>3. Information we receive</h2>
 
-<h3>3.1 Anonymous usage analytics</h3>
+<h3>3.1 Usage data</h3>
 <p>
   Settl uses <a href="https://posthog.com/" rel="noopener">PostHog</a>, hosted on its
   European infrastructure, to understand which features people use and where they get
@@ -152,6 +167,13 @@
   When the app hits an error, a technical report (the error and where in the code it
   happened) is also sent to PostHog, so we can count how often it happens.
 </p>
+<p>
+  <strong>Turning it off.</strong> From version 1.7, you can turn off <em>Share usage
+  data</em> in Settings. Settl then sends no more events to PostHog, and drops any still
+  waiting to be sent. When it starts, the app still asks PostHog for its settings, and
+  that request can include the random identifier and shows your IP address. The error and
+  speed reports in section 3.2 are not affected by this switch.
+</p>
 
 <h3>3.2 Crash and performance diagnostics</h3>
 <p>
@@ -176,14 +198,16 @@
 
 <h3>3.4 Problem reports and feedback you choose to send</h3>
 <p>
-  If you tap <em>Report a Problem</em> and submit the form, the message you write is sent
+  If you open the <em>Report a Problem</em> form and submit it, the message you write is sent
   to Sentry. Nothing is sent unless you submit the form yourself. In Settl 1.6.0 and
   earlier, the form also has optional name and email fields; if you fill them in, they are
   sent with your report. Later versions don't ask for them.
 </p>
 <p>
-  If you tap <em>Send Feedback</em>, your email app opens a message to us. If you send it,
-  we receive your email address and whatever you write, as with any email.
+  If you tap <em>Send Feedback</em> (<em>Feedback and problems</em> from version 1.7), your
+  email app opens a message to us. From version 1.7 it starts with your app version, phone
+  model and Android version, which you can delete. If you send it, we receive your email
+  address and whatever the message says, as with any email.
 </p>
 
 <h3>3.5 App updates</h3>
@@ -208,7 +232,7 @@
   <li>No collection of your name, email address, or phone number, unless you email us</li>
   <li>No access to your contacts, photos, camera, microphone, or precise location</li>
   <li>No advertising, no ad networks, and no sale or sharing of data with data brokers</li>
-  <li>No transmission of your groups, expenses, or amounts off your device</li>
+  <li>No sending of your groups, expenses, or amounts to us</li>
 </ul>
 
 <h2>5. Why we process this information</h2>
@@ -224,7 +248,7 @@
 <table>
   <thead><tr><th>Provider</th><th>Purpose</th><th>Policy</th></tr></thead>
   <tbody>
-    <tr><td>PostHog (EU)</td><td>Anonymous usage analytics, error counts and in-app surveys</td><td><a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a></td></tr>
+    <tr><td>PostHog (EU)</td><td>Usage data, error counts and in-app surveys</td><td><a href="https://posthog.com/privacy" rel="noopener">posthog.com/privacy</a></td></tr>
     <tr><td>Sentry</td><td>Crash and performance diagnostics, problem reports</td><td><a href="https://sentry.io/privacy/" rel="noopener">sentry.io/privacy</a></td></tr>
     <tr><td>Expo</td><td>App update delivery</td><td><a href="https://expo.dev/privacy" rel="noopener">expo.dev/privacy</a></td></tr>
     <tr><td>Google Play</td><td>Distribution</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
@@ -240,16 +264,19 @@
 <h2>7. How long information is kept</h2>
 <p>
   Data on your device is kept until you delete it in the app, clear the app's storage, or
-  uninstall Settl. Analytics events and crash reports are retained by our providers under
+  uninstall Settl. Files you shared, and backup files in a folder you chose, stay where they
+  are until you delete them. Analytics events and crash reports are retained by our providers under
   their standard retention periods, after which they are deleted automatically.
 </p>
 
 <h2>8. Your choices and rights</h2>
 <p>
   Because Settl holds your expense data locally and identifies you to no one, the most
-  direct control is in your hands: deleting a group removes it, and uninstalling the app
-  or clearing its storage removes everything at once. Note that uninstalling deletes your
-  data permanently, since there is no cloud copy to restore from.
+  direct control is in your hands: a group you delete stays in Recently deleted for 30 days
+  and is then removed, and uninstalling the app
+  or clearing its storage removes everything the app holds. We have no copy to restore from,
+  so make a backup first if you want to keep your data. From version 1.7, you can also turn
+  usage data off in Settings.
 </p>
 <p>
   Depending on where you live, you may have rights to access, correct, delete, or object
@@ -270,8 +297,8 @@
 
 <h2>10. Security</h2>
 <p>
-  Your expense data never travels over the network, which removes the largest category of
-  risk. Data sent to our providers is encrypted in transit using HTTPS. No system is
+  Settl never sends your expense data to us, which removes the largest category of risk.
+  Backup files are not encrypted, so keep them somewhere only you can open. Data sent to our providers is encrypted in transit using HTTPS. No system is
   perfectly secure, but Settl deliberately holds as little as possible.
 </p>
 
@@ -289,7 +316,7 @@
 </p>
 
 <footer>
-  Privacy policy for Settl (<code>com.settl.app</code>) &middot; Last updated 6 December 2026
+  Privacy policy for Settl (<code>com.settl.app</code>) &middot; Last updated 26 December 2026
 </footer>
 
 </div>
